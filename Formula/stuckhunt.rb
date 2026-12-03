@@ -1,16 +1,16 @@
 class Stuckhunt < Formula
-  desc "N-up Rex session viewer and Duck Hunt cleanup game inside your terminal"
+  desc "Rex session cleanup game — N-up Rex session viewer with Duck Hunt animations"
   homepage "https://github.com/dshaw/stuckhunt"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dshaw/stuckhunt/releases/download/v0.1.1/stuckhunt-v0.1.1-darwin-arm64.tar.gz"
-      sha256 "ea953b507225827df5343a36611286d006768c148a44832c65900e0678735b07"
+      url "https://github.com/dshaw/stuckhunt/releases/download/v0.1.2/stuckhunt-v0.1.2-darwin-arm64.tar.gz"
+      sha256 "476fa46fa0c70b816e82f045ed9c848f20a34296ff56becea67930c25b37dd73"
     else
-      url "https://github.com/dshaw/stuckhunt/releases/download/v0.1.1/stuckhunt-v0.1.1-darwin-x64.tar.gz"
-      sha256 "a7e1280da6311bacfb760ffc858378bb09136b676db1462a3a22d0603772c447"
+      url "https://github.com/dshaw/stuckhunt/releases/download/v0.1.2/stuckhunt-v0.1.2-darwin-x64.tar.gz"
+      sha256 "79283ae770e2b8678b8f6dd53899afc47d9659db380e28ad1eaee1888b741bd4"
     end
   end
 
